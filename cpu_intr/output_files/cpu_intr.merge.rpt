@@ -1,0 +1,771 @@
+Partition Merge report for cpu_intr
+Sat Jun 07 18:53:56 2025
+Quartus II 64-Bit Version 14.0.0 Build 200 06/17/2014 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Partition Merge Summary
+  3. Partition Merge Netlist Types Used
+  4. Partition Merge Rapid Recompile Summary
+  5. Connections to In-System Debugging Instance "auto_signaltap_0"
+  6. Partition Merge Partition Pin Processing
+  7. Partition Merge Resource Usage Summary
+  8. Partition Merge RAM Summary
+  9. Partition Merge Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2014 Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus II License Agreement,
+the Altera MegaCore Function License Agreement, or other 
+applicable license agreement, including, without limitation, 
+that your use is for the sole purpose of programming logic 
+devices manufactured by Altera and sold by Altera or its 
+authorized distributors.  Please refer to the applicable 
+agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Partition Merge Summary                                                       ;
++---------------------------------+---------------------------------------------+
+; Partition Merge Status          ; Successful - Sat Jun 07 18:53:56 2025       ;
+; Quartus II 64-Bit Version       ; 14.0.0 Build 200 06/17/2014 SJ Full Version ;
+; Revision Name                   ; cpu_intr                                    ;
+; Top-level Entity Name           ; cpu_intr                                    ;
+; Family                          ; Cyclone V                                   ;
+; Logic utilization (in ALMs)     ; 3,020 / 32,070 ( 9 % )                      ;
+; Total registers                 ; 4196                                        ;
+; Total pins                      ; 3 / 457 ( < 1 % )                           ;
+; Total virtual pins              ; 0                                           ;
+; Total block memory bits         ; 138,240 / 4,065,280 ( 3 % )                 ;
+; Total DSP Blocks                ; 0 / 87 ( 0 % )                              ;
+; Total HSSI RX PCSs              ; 0                                           ;
+; Total HSSI PMA RX Deserializers ; 0                                           ;
+; Total HSSI TX PCSs              ; 0                                           ;
+; Total HSSI PMA TX Serializers   ; 0                                           ;
+; Total PLLs                      ; 0 / 6 ( 0 % )                               ;
+; Total DLLs                      ; 0 / 4 ( 0 % )                               ;
++---------------------------------+---------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge Netlist Types Used                                                                                                   ;
++--------------------------------+----------------+--------------------------+------------------------+--------------------------------+
+; Partition Name                 ; Partition Type ; Netlist Type Used        ; Netlist Type Requested ; Partition Contents             ;
++--------------------------------+----------------+--------------------------+------------------------+--------------------------------+
+; Top                            ; User-created   ; Hybrid (Rapid Recompile) ; Source File            ;                                ;
+; sld_hub:auto_hub               ; Auto-generated ; Hybrid (Rapid Recompile) ; Post-Synthesis         ; sld_hub:auto_hub               ;
+; sld_signaltap:auto_signaltap_0 ; Auto-generated ; Hybrid (Rapid Recompile) ; Post-Synthesis         ; sld_signaltap:auto_signaltap_0 ;
+; hard_block:auto_generated_inst ; Auto-generated ; Hybrid (Rapid Recompile) ; Source File            ; hard_block:auto_generated_inst ;
++--------------------------------+----------------+--------------------------+------------------------+--------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge Rapid Recompile Summary                                                                                          ;
++--------------------------------+------------------------+--------------------------------+-------------------------------+-------+
+; Partition Name                 ; Rapid Recompile Status ; Netlist Preservation Requested ; Netlist Preservation Achieved ; Notes ;
++--------------------------------+------------------------+--------------------------------+-------------------------------+-------+
+; Top                            ; Engaged                ; 100.00% (4714 / 4714)          ; 100.00% (4714 / 4714)         ;       ;
+; sld_hub:auto_hub               ; Engaged                ; 90.74% (245 / 270)             ; 84.81% (229 / 270)            ;       ;
+; sld_signaltap:auto_signaltap_0 ; Engaged                ; 89.83% (3621 / 4031)           ; 86.95% (3505 / 4031)          ;       ;
+; hard_block:auto_generated_inst ; Engaged                ; 100.00% (23 / 23)              ; 100.00% (23 / 23)             ;       ;
++--------------------------------+------------------------+--------------------------------+-------------------------------+-------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Connections to In-System Debugging Instance "auto_signaltap_0"                                                                                                                                 ;
++---------------------------------------------+---------------+-----------+--------------------------------+-------------------+-------------------------------------------------------+---------+
+; Name                                        ; Type          ; Status    ; Partition Name                 ; Netlist Type Used ; Actual Connection                                     ; Details ;
++---------------------------------------------+---------------+-----------+--------------------------------+-------------------+-------------------------------------------------------+---------+
+; clock                                       ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; clock~input                                           ; N/A     ;
+; sccpu_dataflow:cpu|alu[0]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux31~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[0]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux31~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[10]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux21~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[10]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux21~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[11]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux20~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[11]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux20~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[12]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux19~9 ; N/A     ;
+; sccpu_dataflow:cpu|alu[12]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux19~9 ; N/A     ;
+; sccpu_dataflow:cpu|alu[13]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux18~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[13]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux18~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[14]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux17~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[14]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux17~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[15]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux16~2 ; N/A     ;
+; sccpu_dataflow:cpu|alu[15]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux16~2 ; N/A     ;
+; sccpu_dataflow:cpu|alu[16]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux15~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[16]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux15~0 ; N/A     ;
+; sccpu_dataflow:cpu|alu[17]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux14~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[17]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux14~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[18]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux13~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[18]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux13~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[19]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux12~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[19]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux12~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[1]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux30~6 ; N/A     ;
+; sccpu_dataflow:cpu|alu[1]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux30~6 ; N/A     ;
+; sccpu_dataflow:cpu|alu[20]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux11~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[20]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux11~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[21]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux10~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[21]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux10~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[22]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux9~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[22]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux9~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[23]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux8~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[23]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux8~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[24]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux7~4  ; N/A     ;
+; sccpu_dataflow:cpu|alu[24]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux7~4  ; N/A     ;
+; sccpu_dataflow:cpu|alu[25]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux6~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[25]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux6~3  ; N/A     ;
+; sccpu_dataflow:cpu|alu[26]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux5~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[26]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux5~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[27]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux4~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[27]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux4~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[28]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux3~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[28]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux3~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[29]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux2~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[29]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux2~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[2]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux29~5 ; N/A     ;
+; sccpu_dataflow:cpu|alu[2]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux29~5 ; N/A     ;
+; sccpu_dataflow:cpu|alu[30]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux1~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[30]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux1~5  ; N/A     ;
+; sccpu_dataflow:cpu|alu[31]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux0~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[31]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux0~0  ; N/A     ;
+; sccpu_dataflow:cpu|alu[3]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux28~5 ; N/A     ;
+; sccpu_dataflow:cpu|alu[3]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux28~5 ; N/A     ;
+; sccpu_dataflow:cpu|alu[4]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux27~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[4]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux27~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[5]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux26~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[5]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux26~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[6]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux25~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[6]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux25~3 ; N/A     ;
+; sccpu_dataflow:cpu|alu[7]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux24~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[7]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux24~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[8]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux23~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[8]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux23~4 ; N/A     ;
+; sccpu_dataflow:cpu|alu[9]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux22~5 ; N/A     ;
+; sccpu_dataflow:cpu|alu[9]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|alu:al_unit|mux4x32:se1ect|Mux22~5 ; N/A     ;
+; sccpu_dataflow:cpu|inst[0]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux31~3                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[0]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux31~3                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[10]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[10]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[11]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux20~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[11]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux20~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[12]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux19~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[12]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux19~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[13]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux18~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[13]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux18~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[14]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux17~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[14]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux17~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[15]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[15]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[16]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux15~1                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[16]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux15~1                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[17]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux11~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[17]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux11~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[18]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux13~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[18]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux13~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[19]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux12~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[19]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux12~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[1]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux30~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[1]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux30~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[20]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux11~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[20]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux11~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[21]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux10~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[21]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux10~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[22]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux9~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[22]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux9~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[23]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux8~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[23]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux8~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[24]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux7~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[24]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux7~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[25]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux6~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[25]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux6~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[26]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux5~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[26]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux5~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[27]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux4~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[27]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux4~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[28]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux3~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[28]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux3~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[29]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux2~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[29]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux2~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[2]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux29~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[2]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux29~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[30]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux1~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[30]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux1~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[31]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux0~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[31]                 ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux0~0                                  ; N/A     ;
+; sccpu_dataflow:cpu|inst[3]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux28~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[3]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux28~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[4]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux27~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[4]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux27~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[5]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux26~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[5]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux26~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[6]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux25~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[6]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux25~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[7]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[7]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[8]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[8]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[9]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inst[9]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sci_intr:imem|Mux16~0                                 ; N/A     ;
+; sccpu_dataflow:cpu|inta                     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|inta              ; N/A     ;
+; sccpu_dataflow:cpu|inta                     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|inta              ; N/A     ;
+; sccpu_dataflow:cpu|intr                     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; intr~input                                            ; N/A     ;
+; sccpu_dataflow:cpu|intr                     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; intr~input                                            ; N/A     ;
+; sccpu_dataflow:cpu|mem[0]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1040                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[0]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1040                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[10]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1057                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[10]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1057                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[11]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1074                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[11]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1074                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[12]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1091                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[12]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1091                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[13]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1108                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[13]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1108                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[14]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1125                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[14]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1125                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[15]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1142                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[15]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1142                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[16]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1159                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[16]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1159                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[17]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1176                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[17]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1176                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[18]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1193                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[18]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1193                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[19]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1210                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[19]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1210                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[1]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1227                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[1]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1227                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[20]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1244                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[20]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1244                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[21]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1261                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[21]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1261                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[22]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1278                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[22]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1278                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[23]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1295                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[23]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1295                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[24]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1312                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[24]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1312                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[25]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1329                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[25]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1329                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[26]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1346                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[26]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1346                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[27]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1363                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[27]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1363                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[28]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1380                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[28]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1380                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[29]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1397                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[29]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1397                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[2]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1414                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[2]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1414                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[30]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1431                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[30]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1431                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[31]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1448                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[31]                  ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1448                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[3]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1465                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[3]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1465                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[4]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1482                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[4]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1482                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[5]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1499                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[5]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1499                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[6]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1516                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[6]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1516                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[7]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1533                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[7]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1533                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[8]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1550                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[8]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1550                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[9]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1567                                ; N/A     ;
+; sccpu_dataflow:cpu|mem[9]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; scd_intr:dmem|ram~1567                                ; N/A     ;
+; sccpu_dataflow:cpu|pc[0]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[0]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[0]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[0]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[10]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[10]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[10]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[10]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[11]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[11]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[11]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[11]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[12]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[12]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[12]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[12]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[13]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[13]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[13]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[13]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[14]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[14]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[14]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[14]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[15]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[15]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[15]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[15]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[16]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[16]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[16]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[16]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[17]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[17]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[17]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[17]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[18]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[18]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[18]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[18]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[19]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[19]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[19]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[19]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[1]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[1]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[1]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[1]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[20]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[20]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[20]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[20]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[21]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[21]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[21]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[21]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[22]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[22]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[22]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[22]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[23]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[23]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[23]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[23]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[24]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[24]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[24]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[24]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[25]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[25]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[25]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[25]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[26]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[26]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[26]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[26]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[27]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[27]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[27]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[27]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[28]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[28]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[28]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[28]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[29]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[29]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[29]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[29]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[2]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[2]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[2]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[2]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[30]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[30]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[30]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[30]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[31]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[31]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[31]                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[31]                     ; N/A     ;
+; sccpu_dataflow:cpu|pc[3]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[3]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[3]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[3]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[4]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[4]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[4]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[4]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[5]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[5]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[5]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[5]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[6]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[6]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[6]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[6]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[7]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[7]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[7]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[7]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[8]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[8]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[8]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[8]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[9]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[9]                      ; N/A     ;
+; sccpu_dataflow:cpu|pc[9]                    ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|dff32:ip|q[9]                      ; N/A     ;
+; sccpu_dataflow:cpu|resetn                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; resetn~input                                          ; N/A     ;
+; sccpu_dataflow:cpu|resetn                   ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; resetn~input                                          ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc~_wirecell     ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc     ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc~_wirecell     ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_ovr ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_ovr           ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_ovr ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_ovr           ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_sys ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_sys           ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_sys ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_sys           ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_uni ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_uni           ; N/A     ;
+; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_uni ; pre-synthesis ; connected ; Top                            ; post-synthesis    ; sccpu_dataflow:cpu|sccu_dataflow:cu|exc_uni           ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|gnd                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~GND                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
+; auto_signaltap_0|vcc                        ; post-fitting  ; connected ; sld_signaltap:auto_signaltap_0 ; post-synthesis    ; sld_signaltap:auto_signaltap_0|~VCC                   ; N/A     ;
++---------------------------------------------+---------------+-----------+--------------------------------+-------------------+-------------------------------------------------------+---------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge Partition Pin Processing                                                                                        ;
++-----------------------------------+-----------+---------------+-------------------+---------------------------------------------+
+; Name                              ; Partition ; Type          ; Location          ; Status                                      ;
++-----------------------------------+-----------+---------------+-------------------+---------------------------------------------+
+; altera_reserved_tck               ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- altera_reserved_tck        ; Top       ; Input Pad     ; Unplaced          ; Synthesized                                 ;
+;     -- altera_reserved_tck~input  ; Top       ; Input Buffer  ; Unplaced          ; Synthesized                                 ;
+;                                   ;           ;               ;                   ;                                             ;
+; altera_reserved_tdi               ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- altera_reserved_tdi        ; Top       ; Input Pad     ; Unplaced          ; Synthesized                                 ;
+;     -- altera_reserved_tdi~input  ; Top       ; Input Buffer  ; Unplaced          ; Synthesized                                 ;
+;                                   ;           ;               ;                   ;                                             ;
+; altera_reserved_tdo               ; Top       ; Output Port   ; n/a               ;                                             ;
+;     -- altera_reserved_tdo        ; Top       ; Output Pad    ; Unplaced          ; Synthesized                                 ;
+;     -- altera_reserved_tdo~output ; Top       ; Output Buffer ; Unplaced          ; Synthesized                                 ;
+;                                   ;           ;               ;                   ;                                             ;
+; altera_reserved_tms               ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- altera_reserved_tms        ; Top       ; Input Pad     ; Unplaced          ; Synthesized                                 ;
+;     -- altera_reserved_tms~input  ; Top       ; Input Buffer  ; Unplaced          ; Synthesized                                 ;
+;                                   ;           ;               ;                   ;                                             ;
+; clock                             ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- clock                      ; Top       ; Input Pad     ; IOPAD_X32_Y0_N0   ; Preserved from Post-Fit or Imported Netlist ;
+;     -- clock~input                ; Top       ; Input Buffer  ; IOIBUF_X32_Y0_N1  ; Preserved from Post-Fit or Imported Netlist ;
+;                                   ;           ;               ;                   ;                                             ;
+; intr                              ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- intr                       ; Top       ; Input Pad     ; IOPAD_X12_Y0_N17  ; Preserved from Post-Fit or Imported Netlist ;
+;     -- intr~input                 ; Top       ; Input Buffer  ; IOIBUF_X12_Y0_N18 ; Preserved from Post-Fit or Imported Netlist ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_0_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_10_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_11_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_12_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_13_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_14_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_15_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_16_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_17_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_18_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_19_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_1_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_20_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_21_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_22_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_23_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_24_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_25_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_26_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_27_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_28_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_29_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_2_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_30_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_31_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_3_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_4_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_5_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_6_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_7_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_8_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_alu_9_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_cu_exc             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_cu_exc_ovr         ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_cu_exc_sys         ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_cu_exc_uni         ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_0_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_10_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_11_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_12_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_13_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_14_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_15_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_16_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_17_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_18_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_19_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_1_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_20_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_21_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_22_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_23_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_24_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_25_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_26_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_27_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_28_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_29_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_2_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_30_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_31_           ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_3_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_4_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_5_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_6_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_7_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_8_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inst_9_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_inta               ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_intr               ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_0_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_10_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_11_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_12_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_13_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_14_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_15_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_16_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_17_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_18_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_19_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_1_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_20_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_21_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_22_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_23_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_24_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_25_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_26_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_27_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_28_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_29_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_2_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_30_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_31_            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_3_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_4_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_5_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_6_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_7_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_8_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_mem_9_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_0_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_10_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_11_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_12_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_13_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_14_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_15_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_16_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_17_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_18_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_19_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_1_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_20_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_21_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_22_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_23_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_24_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_25_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_26_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_27_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_28_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_29_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_2_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_30_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_31_             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_3_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_4_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_5_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_6_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_7_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_8_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_pc_9_              ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; pre_syn.bp.cpu_resetn             ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
+; resetn                            ; Top       ; Input Port    ; n/a               ;                                             ;
+;     -- resetn                     ; Top       ; Input Pad     ; IOPAD_X36_Y0_N0   ; Preserved from Post-Fit or Imported Netlist ;
+;     -- resetn~input               ; Top       ; Input Buffer  ; IOIBUF_X36_Y0_N1  ; Preserved from Post-Fit or Imported Netlist ;
+;                                   ;           ;               ;                   ;                                             ;
+; ~QUARTUS_CREATED_GND~0            ; Top       ; Output Port   ; n/a               ;                                             ;
+;                                   ;           ;               ;                   ;                                             ;
++-----------------------------------+-----------+---------------+-------------------+---------------------------------------------+
+
+
++------------------------------------------------------------------+
+; Partition Merge Resource Usage Summary                           ;
++---------------------------------------------+--------------------+
+; Resource                                    ; Usage              ;
++---------------------------------------------+--------------------+
+; Estimate of Logic utilization (ALMs needed) ; 3630               ;
+;                                             ;                    ;
+; Combinational ALUT usage for logic          ; 2337               ;
+;     -- 7 input functions                    ; 283                ;
+;     -- 6 input functions                    ; 1009               ;
+;     -- 5 input functions                    ; 350                ;
+;     -- 4 input functions                    ; 189                ;
+;     -- <=3 input functions                  ; 506                ;
+;                                             ;                    ;
+; Dedicated logic registers                   ; 4196               ;
+;                                             ;                    ;
+; I/O pins                                    ; 3                  ;
+; Total MLAB memory bits                      ; 0                  ;
+; Total block memory bits                     ; 138240             ;
+; Total DSP Blocks                            ; 0                  ;
+; Maximum fan-out node                        ; fenpin:fp1|clk_out ;
+; Maximum fan-out                             ; 2107               ;
+; Total fan-out                               ; 30064              ;
+; Average fan-out                             ; 3.73               ;
++---------------------------------------------+--------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge RAM Summary                                                                                                                                                                                                                                                                                 ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+; Name                                                                                                                                                                                                  ; Type ; Mode             ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size   ; MIF  ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+; sld_signaltap:auto_signaltap_0|sld_signaltap_impl:sld_signaltap_body|sld_signaltap_implb:sld_signaltap_body|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_ma84:auto_generated|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 1024         ; 135          ; 1024         ; 135          ; 138240 ; None ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+--------+------+
+
+
++--------------------------+
+; Partition Merge Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Partition Merge
+    Info: Version 14.0.0 Build 200 06/17/2014 SJ Full Version
+    Info: Processing started: Sat Jun 07 18:53:50 2025
+Info: Command: quartus_cdb --read_settings_files=on --write_settings_files=off cpu_intr -c cpu_intr --merge=on --recompile=on
+Info (12849): Using Hybrid (Rapid Recompile) netlist for partition "Top"
+Info (12849): Using Hybrid (Rapid Recompile) netlist for partition "sld_hub:auto_hub"
+Info (12849): Using Hybrid (Rapid Recompile) netlist for partition "sld_signaltap:auto_signaltap_0"
+Info (35024): Succesfully connected in-system debug instance "auto_signaltap_0" to all 303 required data inputs, trigger inputs, acquisition clocks, and dynamic pins
+Info (35002): Resolved and merged 3 partition(s)
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 9 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 6228 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 6 input pins
+    Info (21059): Implemented 1 output pins
+    Info (21061): Implemented 6083 logic cells
+    Info (21064): Implemented 135 RAM segments
+Warning (20013): Ignored assignments for entity "altsyncram_2884" -- entity does not exist in design
+    Warning (20014): Assignment for entity set_global_assignment -name OPTIMIZE_POWER_DURING_SYNTHESIS NORMAL_COMPILATION -entity altsyncram_2884 -tag quartusii was ignored
+Info: Quartus II 64-Bit Partition Merge was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 4952 megabytes
+    Info: Processing ended: Sat Jun 07 18:53:56 2025
+    Info: Elapsed time: 00:00:06
+    Info: Total CPU time (on all processors): 00:00:06
+
+
